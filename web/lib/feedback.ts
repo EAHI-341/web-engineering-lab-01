@@ -2,6 +2,7 @@ import { promises as fs } from "fs";
 import path from "path";
 
 export type Feedback = {
+  id: number;
   name: string;
   message: string;
 };
@@ -13,13 +14,28 @@ export async function getFeedback(): Promise<Feedback[]> {
   return JSON.parse(fileContents) as Feedback[];
 }
 
-export async function addFeedback(feedback: Feedback): Promise<void> {
+export async function addFeedback(
+  feedback: Omit<Feedback, "id">,
+): Promise<Feedback> {
   const currentFeedback = await getFeedback();
-  currentFeedback.push(feedback);
+
+  const newId =
+    currentFeedback.length > 0
+      ? Math.max(...currentFeedback.map((item) => item.id)) + 1
+      : 1;
+
+  const newFeedback: Feedback = {
+    id: newId,
+    ...feedback,
+  };
+
+  currentFeedback.push(newFeedback);
 
   await fs.writeFile(
     filePath,
     JSON.stringify(currentFeedback, null, 2),
     "utf8",
   );
+
+  return newFeedback;
 }
