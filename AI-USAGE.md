@@ -6,20 +6,26 @@ ChatGPT
 
 ## Purpose of AI Assistance
 
-AI was used to understand the lab tasks, troubleshoot errors, and guide the implementation of React components.
+AI was used to understand the lab tasks, implement PostgreSQL database operations using Drizzle ORM, and troubleshoot errors.
 
 ## Tasks Assisted
 
-- Creating TypeScript interfaces and data.
-- Creating reusable React components.
-- Implementing booking functionality using useState.
-- Troubleshooting CSS and build errors.
-- Understanding Client-Side Rendering (CSR).
+- Creating database schemas using Drizzle ORM.
+- Defining tables, primary keys, foreign keys, and constraints.
+- Generating and applying database migrations.
+- Seeding the database with sample office hour slots.
+- Testing database constraints and rejected writes.
+- Implementing transactions and rollback.
+- Comparing query performance using EXPLAIN ANALYZE.
+- Creating an index on the feedback name column.
+- Comparing N+1 queries with relational queries.
+- Connecting the Office Hours page to the database.
+- Displaying available seats from database bookings.
 
 ## Verification
 
-All code was tested locally using Vite. The production build completed successfully, and the booking buttons were tested in the browser.
+All database scripts were tested locally using PGlite and Drizzle ORM. Database constraints, transactions, query performance, and relational queries were verified. The Office Hours page was also tested successfully in the browser.
 
 ## Student Responsibility
 
-The student reviewed, implemented, tested, and verified the code.
+The student reviewed, implemented, tested, and verified the code and database operations.
