@@ -36,3 +36,12 @@ Tests included:
 ### Developer Verification
 
 The implementation and test results were reviewed manually. The existing Lab 7 feedback page was also checked after the API changes.
+
+## Lab 10 – Authentication
+
+- Used AI assistance to understand password hashing with scrypt.
+- Used AI assistance to implement registration and login using server actions.
+- Used AI assistance to implement database-backed sessions and secure cookies.
+- Used AI assistance to understand JWT signing, verification, and expiration.
+- Reviewed OAuth, ID tokens, CSRF protection, and passkeys.
+- Tested registration, password hashing, login, protected routes, logout, and JWT verification.

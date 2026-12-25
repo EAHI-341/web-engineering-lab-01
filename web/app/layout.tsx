@@ -25,6 +25,10 @@ export default function RootLayout({
             <Link href="/office-hours">Office Hours</Link>
             {" | "}
             <Link href="/feedback">Feedback</Link>
+            {" | "}
+            <Link href="/register">Register</Link>
+            {" | "}
+            <Link href="/account">My account</Link>
           </nav>
         </header>
 
