@@ -3,8 +3,8 @@ import Link from "next/link";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Web Engineering Lab",
-  description: "Web Engineering Lab 07",
+  title: "Campus Lost & Found Board",
+  description: "A campus platform to report and find lost belongings.",
 };
 
 export default function RootLayout({
@@ -18,9 +18,11 @@ export default function RootLayout({
         <a href="#main-content">Skip to content</a>
 
         <header>
-          <h1>Web Engineering Lab</h1>
+          <h1>Campus Lost & Found</h1>
           <nav>
             <Link href="/">Home</Link>
+            {" | "}
+            <Link href="/items">Lost & Found</Link>
             {" | "}
             <Link href="/office-hours">Office Hours</Link>
             {" | "}
@@ -35,7 +37,7 @@ export default function RootLayout({
         <main id="main-content">{children}</main>
 
         <footer>
-          <p>Web Engineering Lab 07</p>
+          <p>Campus Lost & Found Board | Web Engineering Lab</p>
         </footer>
       </body>
     </html>
